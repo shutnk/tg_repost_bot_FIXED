@@ -1,0 +1,5 @@
+telethon==1.36.0
+python-dotenv==1.0.1
+cryptg==0.4.0
+# BUG6 FIX: pycryptodome — fallback если cryptg не компилируется (нет gcc/libssl)
+pycryptodome>=3.20.0
